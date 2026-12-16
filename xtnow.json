@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 {"at":1797394137846,"v":{"lo":{"lat":64.46000000000001,"lon":141.78999999999996,"v":-47.2,"off":36000,"k":"gc","ci":null,"cur":["RU",63.46,142.79,"オイミャコン","Oymyakon"]},"hi":{"lat":-26.5,"lon":137.5,"v":42.4,"off":37800,"k":"g","ci":3,"cur":null},"np":{"lat":90,"lon":0,"v":null,"off":null,"k":"np","ci":null,"cur":null},"sp":{"lat":-90,"lon":0,"v":null,"off":null,"k":"sp","ci":null,"cur":null}}}
+=======
+{"at":1797397841802,"v":{"lo":{"lat":64.46000000000001,"lon":141.78999999999996,"v":-47.7,"off":36000,"k":"gc","ci":null,"cur":["RU",63.46,142.79,"オイミャコン","Oymyakon"]},"hi":{"lat":-26.5,"lon":137.5,"v":42.7,"off":37800,"k":"g","ci":3,"cur":null},"np":{"lat":90,"lon":0,"v":null,"off":null,"k":"np","ci":null,"cur":null},"sp":{"lat":-90,"lon":0,"v":null,"off":null,"k":"sp","ci":null,"cur":null}}}
+>>>>>>> Stashed changes
